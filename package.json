@@ -21,7 +21,7 @@
   "dependencies": {
     "express": "^4.22.3",
     "helmet": "^3.23.0",
-    "nodemon": "^2.0.4",
+    "nodemon": "^2.0.22",
     "path": "^0.12.7"
   }
 }
